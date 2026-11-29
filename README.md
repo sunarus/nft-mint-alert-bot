@@ -157,6 +157,10 @@ belum diumumkan — bot akan menampilkannya sebagai TBA).
 ⚠️ Klaim hanya lewat link resmi proyek. Jangan pernah kirim seed phrase / private key ke siapa pun.
 ```
 
+## Pemilik / Owner
+
+Dibuat oleh pemilik wallet publik `0xbb7ae3f19aafe374eecedec0d65611d445921826` (wallet mint NFT, profil OpenSea `defisniper`). Wallet ini dipakai sebagai default yang dipantau bot ini (`WATCH_WALLETS` di `check.py` dan `.env.example`).
+
 ## Lisensi
 
 MIT — lihat `LICENSE`.
