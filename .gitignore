@@ -1,0 +1,11 @@
+# Rahasia & state lokal — jangan pernah di-commit.
+.env
+state.json
+state.json.tmp
+mints.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
